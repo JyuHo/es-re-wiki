@@ -1,10 +1,10 @@
-Chaque jeu a son classement, visible dans ES-RE et [sur le web](https://es-re-versus.es-versus.workers.dev).
+Chaque jeu a son classement, visible dans ES-RE et [sur le web](https://online.emulationstation-re.org).
 
 ## Le voir
 
 - **Versus** : dans la page Versus, le bouton <kbd class="y">Y</kbd> ouvre le classement du jeu choisi.
 - **Challenges** : il est dans la page de chaque challenge. <kbd class="y">Y</kbd> montre tous les scores.
-- **Sur le web** : [la page des classements](https://es-re-versus.es-versus.workers.dev), en français, anglais, allemand et espagnol.
+- **Sur le web** : [la page des classements](https://online.emulationstation-re.org), en français, anglais, allemand et espagnol.
 
 ## Comment marche celui de Versus
 

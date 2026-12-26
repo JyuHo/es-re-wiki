@@ -1,6 +1,9 @@
 {
   "name": "es-re",
   "compatibility_date": "2026-12-17",
+  // l'ancienne adresse, es-re.es-versus.workers.dev, reste active
+  "workers_dev": true,
+  "routes": [{ "pattern": "emulationstation-re.org", "custom_domain": true }],
   "assets": {
     "directory": "site",
     "not_found_handling": "404-page"

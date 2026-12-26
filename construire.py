@@ -14,7 +14,7 @@ import markdown
 
 ICI = Path(__file__).parent
 SITE = ICI / "site"
-ADRESSE = "https://es-re.es-versus.workers.dev"
+ADRESSE = "https://emulationstation-re.org"
 PLAN = json.loads((ICI / "contenu/fr/plan.json").read_text())
 PAGES = [dict(page, partie=partie["nom"]) for partie in PLAN["parties"] for page in partie["pages"]]
 NOTES = {"note": "cat", "attention": "robot"}

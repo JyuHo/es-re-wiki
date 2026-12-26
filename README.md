@@ -1,6 +1,6 @@
 # Wiki ES-RE
 
-Le guide en français d'[EmulationStation-RE](https://github.com/JyuHo/emulationstation-re) : **<https://es-re.es-versus.workers.dev>**
+Le guide en français d'[EmulationStation-RE](https://github.com/JyuHo/emulationstation-re) : **<https://emulationstation-re.org>**
 
 ## Corriger une page
 
