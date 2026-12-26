@@ -31,6 +31,10 @@ Les deux joueurs doivent avoir **exactement la même version** du jeu. **Que man
 
 ## Votre adresse IP
 
-- **Jeux avec RetroArch**, en partie rapide comme avec un ami sur internet : pendant la partie, la liste publique de RetroArch montre l'adresse IP de celui qui héberge et le nom du jeu.
-- **Jeux NAOMI**, avec Flycast : le match passe par notre serveur, votre adversaire ne voit pas votre adresse.
-- **Avec un ami sur le même réseau** : choisissez *Sur le même réseau*, rien n'est annoncé.
+- **Sur internet**, le match passe par le serveur d'ES-RE, en partie rapide comme avec un ami : votre adversaire ne voit pas votre adresse, et rien n'est annoncé dans une liste publique.
+- **Sur le même réseau**, les deux ordinateurs se parlent directement, sans passer par internet.
+
+Le serveur est gratuit et porte un nombre limité de matchs par jour. Au-delà, ES-RE vous le dit : réessayez le lendemain, ou jouez sur le même réseau.
+
+!!! attention
+    Jusqu'à la version **4.0.0-alpha.3**, les jeux RetroArch affichent l'adresse IP de celui qui héberge dans la liste publique de RetroArch. Ces versions ne peuvent pas jouer sur internet avec les suivantes : mettez ES-RE à jour des deux côtés.
