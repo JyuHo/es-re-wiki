@@ -1,0 +1,168 @@
+{
+ "parties": [
+  {
+   "nom": "Premiers pas",
+   "pages": [
+    {
+     "page": "prerequis",
+     "titre": "Prérequis"
+    },
+    {
+     "page": "installer",
+     "titre": "Installer ES-RE"
+    },
+    {
+     "page": "jeux",
+     "titre": "Ajouter des jeux"
+    },
+    {
+     "page": "bios",
+     "titre": "Ajouter les BIOS"
+    },
+    {
+     "page": "fichiers",
+     "titre": "Où sont les fichiers"
+    }
+   ]
+  },
+  {
+   "nom": "Navigation",
+   "pages": [
+    {
+     "page": "vues",
+     "titre": "Vue Systèmes et vue Jeux"
+    },
+    {
+     "page": "menu-principal",
+     "titre": "Menu principal"
+    },
+    {
+     "page": "raccourcis",
+     "titre": "Raccourcis"
+    },
+    {
+     "page": "options",
+     "titre": "Options d'un jeu"
+    },
+    {
+     "page": "scraper",
+     "titre": "Images et textes"
+    },
+    {
+     "page": "collections",
+     "titre": "Collections"
+    }
+   ]
+  },
+  {
+   "nom": "Émulateurs",
+   "pages": [
+    {
+     "page": "catalogue",
+     "titre": "Catalogue d'émulateurs"
+    },
+    {
+     "page": "systemes",
+     "titre": "Systèmes compatibles"
+    },
+    {
+     "page": "arcade",
+     "titre": "Le guide arcade"
+    }
+   ]
+  },
+  {
+   "nom": "ES-ONLINE",
+   "pages": [
+    {
+     "page": "profil",
+     "titre": "Créer son profil"
+    },
+    {
+     "page": "versus",
+     "titre": "Versus et co-op"
+    },
+    {
+     "page": "challenges",
+     "titre": "Challenges"
+    },
+    {
+     "page": "classement",
+     "titre": "Classement"
+    }
+   ]
+  },
+  {
+   "nom": "Manettes",
+   "pages": [
+    {
+     "page": "manette",
+     "titre": "Configurer une manette"
+    },
+    {
+     "page": "padtokey",
+     "titre": "Le clavier sur la manette"
+    }
+   ]
+  },
+  {
+   "nom": "Aller plus loin",
+   "pages": [
+    {
+     "page": "etats",
+     "titre": "Sauvegardes d'état"
+    },
+    {
+     "page": "decors",
+     "titre": "Décorations et shaders"
+    },
+    {
+     "page": "romm",
+     "titre": "RomM"
+    },
+    {
+     "page": "themes",
+     "titre": "Thèmes"
+    },
+    {
+     "page": "problemes",
+     "titre": "Problèmes connus"
+    }
+   ]
+  }
+ ],
+ "consoles": {
+  "psx": "PlayStation",
+  "ps2": "PlayStation 2",
+  "ps3": "PlayStation 3",
+  "ps4": "PlayStation 4",
+  "psp": "PSP",
+  "psvita": "PS Vita",
+  "nds": "Nintendo DS",
+  "3ds": "Nintendo 3DS",
+  "gamecube": "GameCube",
+  "wii": "Wii",
+  "wiiu": "Wii U",
+  "switch": "Switch",
+  "switch2": "Switch 2",
+  "xbox": "Xbox",
+  "xbox360": "Xbox 360",
+  "dreamcast": "Dreamcast",
+  "naomi": "NAOMI",
+  "atomiswave": "Atomiswave",
+  "dos": "DOS",
+  "scummvm": "ScummVM",
+  "atarist": "Atari ST",
+  "c64": "Commodore 64",
+  "c128": "Commodore 128",
+  "c20": "VIC-20",
+  "cplus4": "Plus/4",
+  "pet": "Commodore PET",
+  "msx1": "MSX",
+  "msx2": "MSX2",
+  "msx2+": "MSX2+",
+  "msxturbor": "MSX turbo R",
+  "colecovision": "ColecoVision",
+  "spectravideo": "Spectravideo"
+ }
+}

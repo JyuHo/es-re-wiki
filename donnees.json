@@ -1,0 +1,600 @@
+{
+ "consoles": [
+  {
+   "nom": "Nintendo Entertainment System",
+   "dossier": "nes",
+   "fichiers": [
+    ".fds",
+    ".nes",
+    ".unf",
+    ".unif",
+    ".zip"
+   ],
+   "coeurs": [
+    "Nestopia UE",
+    "Mesen"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Super Nintendo Entertainment System",
+   "dossier": "snes",
+   "fichiers": [
+    ".bs",
+    ".fig",
+    ".sfc",
+    ".smc",
+    ".st",
+    ".swc",
+    ".zip"
+   ],
+   "coeurs": [
+    "Snes9x",
+    "bsnes"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Nintendo 64",
+   "dossier": "n64",
+   "fichiers": [
+    ".bin",
+    ".n64",
+    ".rom",
+    ".v64",
+    ".z64",
+    ".zip"
+   ],
+   "coeurs": [
+    "Mupen64Plus-Next",
+    "ParaLLEl N64"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Nintendo Game Boy",
+   "dossier": "gb",
+   "fichiers": [
+    ".gb",
+    ".zip"
+   ],
+   "coeurs": [
+    "Gambatte",
+    "SameBoy"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Nintendo Game Boy Color",
+   "dossier": "gbc",
+   "fichiers": [
+    ".gbc",
+    ".zip"
+   ],
+   "coeurs": [
+    "Gambatte",
+    "SameBoy"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Nintendo Game Boy Advance",
+   "dossier": "gba",
+   "fichiers": [
+    ".gba",
+    ".zip"
+   ],
+   "coeurs": [
+    "mGBA"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Nintendo DS",
+   "dossier": "nds",
+   "fichiers": [
+    ".nds",
+    ".zip"
+   ],
+   "coeurs": [
+    "melonDS (legacy core)",
+    "DeSmuME"
+   ],
+   "autres": [
+    "melonDS"
+   ]
+  },
+  {
+   "nom": "Sega Mega Drive / Genesis",
+   "dossier": "megadrive",
+   "fichiers": [
+    ".bin",
+    ".gen",
+    ".md",
+    ".smd",
+    ".zip"
+   ],
+   "coeurs": [
+    "Genesis Plus GX",
+    "PicoDrive"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Sega Master System",
+   "dossier": "mastersystem",
+   "fichiers": [
+    ".sms",
+    ".zip"
+   ],
+   "coeurs": [
+    "Genesis Plus GX"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Sega Game Gear",
+   "dossier": "gamegear",
+   "fichiers": [
+    ".gg",
+    ".zip"
+   ],
+   "coeurs": [
+    "Genesis Plus GX"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Sega CD / Mega CD",
+   "dossier": "segacd",
+   "fichiers": [
+    ".chd",
+    ".cue",
+    ".iso",
+    ".m3u",
+    ".zip"
+   ],
+   "coeurs": [
+    "Genesis Plus GX"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Sega 32X",
+   "dossier": "sega32x",
+   "fichiers": [
+    ".32x",
+    ".chd",
+    ".cue",
+    ".iso",
+    ".zip"
+   ],
+   "coeurs": [
+    "PicoDrive"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Sega Saturn",
+   "dossier": "saturn",
+   "fichiers": [
+    ".ccd",
+    ".chd",
+    ".cue",
+    ".iso",
+    ".mds",
+    ".zip"
+   ],
+   "coeurs": [
+    "Kronos"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Sega Dreamcast",
+   "dossier": "dreamcast",
+   "fichiers": [
+    ".cdi",
+    ".chd",
+    ".cue",
+    ".gdi",
+    ".iso",
+    ".zip"
+   ],
+   "coeurs": [
+    "Flycast"
+   ],
+   "autres": [
+    "Flycast",
+    "Redream"
+   ]
+  },
+  {
+   "nom": "Sony PlayStation",
+   "dossier": "psx",
+   "fichiers": [
+    ".bin",
+    ".chd",
+    ".cue",
+    ".iso",
+    ".m3u",
+    ".pbp",
+    ".zip"
+   ],
+   "coeurs": [
+    "Beetle PSX HW"
+   ],
+   "autres": [
+    "DuckStation"
+   ]
+  },
+  {
+   "nom": "Sony PlayStation 2",
+   "dossier": "ps2",
+   "fichiers": [
+    ".bin",
+    ".chd",
+    ".cue",
+    ".iso",
+    ".zip"
+   ],
+   "coeurs": [],
+   "autres": [
+    "PCSX2"
+   ]
+  },
+  {
+   "nom": "Sony PlayStation Portable",
+   "dossier": "psp",
+   "fichiers": [
+    ".chd",
+    ".cso",
+    ".iso",
+    ".pbp",
+    ".zip"
+   ],
+   "coeurs": [
+    "PPSSPP"
+   ],
+   "autres": [
+    "PPSSPP"
+   ]
+  },
+  {
+   "nom": "NEC PC Engine / TurboGrafx-16",
+   "dossier": "pcengine",
+   "fichiers": [
+    ".pce",
+    ".sgx",
+    ".zip"
+   ],
+   "coeurs": [
+    "Beetle PCE Fast",
+    "Beetle PCE"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "NEC PC Engine CD / TurboGrafx-CD",
+   "dossier": "pcenginecd",
+   "fichiers": [
+    ".chd",
+    ".cue",
+    ".iso",
+    ".zip"
+   ],
+   "coeurs": [
+    "Beetle PCE",
+    "Beetle PCE Fast"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "NEC SuperGrafx",
+   "dossier": "supergrafx",
+   "fichiers": [
+    ".pce",
+    ".sgx",
+    ".zip"
+   ],
+   "coeurs": [
+    "Beetle SuperGrafx"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "Arcade",
+   "dossier": "arcade",
+   "fichiers": [
+    ".7z",
+    ".chd",
+    ".zip"
+   ],
+   "coeurs": [
+    "MAME"
+   ],
+   "autres": []
+  },
+  {
+   "nom": "ScummVM",
+   "dossier": "scummvm",
+   "fichiers": [
+    ".scummvm",
+    ".svm",
+    ".zip"
+   ],
+   "coeurs": [
+    "ScummVM"
+   ],
+   "autres": [
+    "ScummVM"
+   ]
+  }
+ ],
+ "emulateurs": [
+  {
+   "nom": "RetroArch",
+   "consoles": []
+  },
+  {
+   "nom": "DuckStation",
+   "consoles": [
+    "psx"
+   ]
+  },
+  {
+   "nom": "PCSX2",
+   "consoles": [
+    "ps2"
+   ]
+  },
+  {
+   "nom": "RPCS3",
+   "consoles": [
+    "ps3"
+   ]
+  },
+  {
+   "nom": "PPSSPP",
+   "consoles": [
+    "psp"
+   ]
+  },
+  {
+   "nom": "melonDS",
+   "consoles": [
+    "nds"
+   ]
+  },
+  {
+   "nom": "Azahar",
+   "consoles": [
+    "3ds"
+   ]
+  },
+  {
+   "nom": "Dolphin",
+   "consoles": [
+    "gamecube",
+    "wii"
+   ]
+  },
+  {
+   "nom": "Cemu",
+   "consoles": [
+    "wiiu"
+   ]
+  },
+  {
+   "nom": "Eden",
+   "consoles": [
+    "switch"
+   ]
+  },
+  {
+   "nom": "Fritchii",
+   "consoles": [
+    "switch",
+    "switch2"
+   ]
+  },
+  {
+   "nom": "xemu",
+   "consoles": [
+    "xbox"
+   ]
+  },
+  {
+   "nom": "Xenia Edge",
+   "consoles": [
+    "xbox360"
+   ]
+  },
+  {
+   "nom": "Flycast",
+   "consoles": [
+    "dreamcast",
+    "naomi",
+    "atomiswave"
+   ]
+  },
+  {
+   "nom": "DOSBox Staging",
+   "consoles": [
+    "dos"
+   ]
+  },
+  {
+   "nom": "ScummVM",
+   "consoles": [
+    "scummvm"
+   ]
+  },
+  {
+   "nom": "Hatari",
+   "consoles": [
+    "atarist"
+   ]
+  },
+  {
+   "nom": "Vita3K",
+   "consoles": [
+    "psvita"
+   ]
+  },
+  {
+   "nom": "shadPS4",
+   "consoles": [
+    "ps4"
+   ]
+  },
+  {
+   "nom": "Redream",
+   "consoles": [
+    "dreamcast"
+   ]
+  },
+  {
+   "nom": "VICE",
+   "consoles": [
+    "c64",
+    "c128",
+    "c20",
+    "cplus4",
+    "pet"
+   ]
+  },
+  {
+   "nom": "openMSX",
+   "consoles": [
+    "msx1",
+    "msx2",
+    "msx2+",
+    "msxturbor",
+    "colecovision",
+    "spectravideo"
+   ]
+  }
+ ],
+ "jeux": [
+  {
+   "nom": "Capcom vs. SNK 2",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "flycast",
+   "console": "naomi"
+  },
+  {
+   "nom": "Final Fight",
+   "coop": true,
+   "genre": "action",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "The King of Fighters 2002",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "The King of Fighters '98",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "Metal Slug 3",
+   "coop": true,
+   "genre": "action",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "Metal Slug X",
+   "coop": true,
+   "genre": "action",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "Marvel vs. Capcom",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "Marvel vs. Capcom 2",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "flycast",
+   "console": "naomi"
+  },
+  {
+   "nom": "Street Fighter Alpha 3",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "Street Fighter III: 3rd Strike",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "Super Mario Kart",
+   "coop": false,
+   "genre": "race",
+   "coeur": "snes9x",
+   "console": "snes"
+  },
+  {
+   "nom": "Streets of Rage",
+   "coop": true,
+   "genre": "action",
+   "coeur": "genesis_plus_gx",
+   "console": "megadrive"
+  },
+  {
+   "nom": "Streets of Rage 2",
+   "coop": true,
+   "genre": "action",
+   "coeur": "genesis_plus_gx",
+   "console": "megadrive"
+  },
+  {
+   "nom": "Super Street Fighter II Turbo",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "Teenage Mutant Ninja Turtles",
+   "coop": true,
+   "genre": "action",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "TMNT: Turtles in Time",
+   "coop": true,
+   "genre": "action",
+   "coeur": "fbneo",
+   "console": "arcade"
+  },
+  {
+   "nom": "Ultimate Mortal Kombat 3",
+   "coop": false,
+   "genre": "fight",
+   "coeur": "fbneo",
+   "console": "arcade"
+  }
+ ]
+}
